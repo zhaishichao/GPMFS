@@ -1,0 +1,10 @@
+.idea
+**/results
+.claude
+__pycache__/
+*.pyc
+*.pyo
+*.pdf
+_paper_text.txt
+_kw.txt
+_unlocked.pdf
